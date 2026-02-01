@@ -1,35 +1,54 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>StudyLock</title>
-<style>
-body {
-  background:#0f1115;
-  color:white;
-  font-family:system-ui;
-  text-align:center;
-  padding:60px;
-}
-h1 { font-size:42px; }
-button {
-  background:#1f6feb;
-  border:none;
-  padding:14px 28px;
-  font-size:18px;
-  color:white;
-  border-radius:10px;
-  cursor:pointer;
-}
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StudyLock</title>
+  <style>
+    body{margin:0;background:#0f1115;color:#e7e7e7;font-family:system-ui;padding:60px}
+    .box{max-width:780px;margin:auto}
+    h1{font-size:44px;margin:0 0 10px}
+    p{color:#9aa3b2;line-height:1.6}
+    .card{background:#121621;border:1px solid #242b39;border-radius:18px;padding:22px;margin:22px 0}
+    .btn{display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:700}
+    .row{display:flex;gap:14px;flex-wrap:wrap}
+    .pill{background:#0e1320;border:1px solid #222a3a;border-radius:999px;padding:8px 12px;color:#cbd5e1}
+    .small{font-size:13px}
+  </style>
 </head>
 <body>
+  <div class="box">
+    <h1>StudyLock</h1>
+    <p>Lock distractions. Unlock grades. A Mac focus timer + website blocker that can’t be stopped without a PIN.</p>
 
-<h1>Lock distractions. Pass exams.</h1>
-<p>StudyLock blocks TikTok, YouTube and distractions during study time.</p>
+    <div class="card">
+      <div class="row">
+        <span class="pill">PIN required to stop</span>
+        <span class="pill">Strict mode auto-reblocks</span>
+        <span class="pill">Weekly report + CSV export</span>
+      </div>
+      <p style="margin-top:14px">
+        Perfect for ATAR/exams. Block YouTube, TikTok, Instagram (or anything you type).
+      </p>
 
-<button onclick="window.location='YOUR_GUMROAD_LINK'">
-Download StudyLock
-</button>
+      <!-- Replace this link after you create Gumroad -->
+      <a class="btn" href="PASTE_YOUR_GUMROAD_LINK_HERE">Download StudyLock</a>
 
+      <p class="small" style="margin-top:14px;color:#9aa3b2">
+        Requires macOS admin password to edit /etc/hosts (standard for blockers).
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin:0 0 8px">How it works</h3>
+      <p style="margin:0">
+        Start a focus session → sites get blocked → can’t exit without PIN → auto-recovery if you try to bypass.
+      </p>
+    </div>
+
+    <p class="small" style="color:#9aa3b2">
+      Support: (your email) • Refunds: 7 days
+    </p>
+  </div>
 </body>
 </html>
